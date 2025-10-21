@@ -4,7 +4,7 @@ import { formatMoney } from '../../utils/money';
 import { DeliveryOptions } from './DeliveryOption';
 import { useState } from 'react';
 
-export function Update({ cartItem,deliveryOptions, loadCart }) {
+export function UpdateQuantity({ cartItem,deliveryOptions, loadCart }) {
 
     const [newQuantity, setNewQuantity] = useState(cartItem.quantity);
 
